@@ -1,0 +1,10 @@
+bin/
+obj/
+.idea/
+.vs/
+.vscode/
+.copilot-azure/
+.git/
+.gitignore
+Dockerfile*
+README.md

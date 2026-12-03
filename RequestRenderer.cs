@@ -49,7 +49,7 @@ internal static class RequestRenderer
 
         output.AppendLine("""<span class="blue">            _</span>""");
         output.AppendLine("""<span class="red">__   __</span><span class="green">_ __</span><span class="blue">| |__         </span><span class="white">View Request Headers</span>""");
-        output.AppendLine("""<span class="red">\ \ / /</span><span class="green">  __|</span><span class="blue"> _  \        </span><a href="https://github.com/b-rito/vrh-PHP">https://github.com/b-rito/vrh-PHP</a>""");
+        output.AppendLine("""<span class="red">\ \ / /</span><span class="green">  __|</span><span class="blue"> _  \        </span><a href="https://github.com/b-rito/vrh-dotnet">https://github.com/b-rito/vrh-dotnet</a>""");
         output.AppendLine("""<span class="red"> \ V /</span><span class="green">| |  </span><span class="blue">| | | |</span>""");
         output.AppendLine("""<span class="red">  \_/ </span><span class="green">|_|  </span><span class="blue">|_| |_|</span>""");
         output.AppendLine();
